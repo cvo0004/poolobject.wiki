@@ -1,3 +1,5 @@
+[Acceso rápido a página 2.](https://github.com/cvo0004/poolobject/wiki/Capturas-de-los-distintos-porcentajes-de-coverage-en-Codecov)
+
 poolobject
 ==========
 Partimos de un codigo dado que crea instancias unicas (Singleton). 
