@@ -1,4 +1,4 @@
-[Acceso rápido a página 2.](https://github.com/cvo0004/poolobject/wiki/Capturas-de-los-distintos-porcentajes-de-coverage-en-Codecov)
+[Acceso rápido a página 2.](https://github.com/cvo0004/poolobject/wiki/PG_C01_Capturas‐de‐los‐distintos‐porcentajes‐de‐coverage‐en‐Codecov)
 
 poolobject
 ==========
