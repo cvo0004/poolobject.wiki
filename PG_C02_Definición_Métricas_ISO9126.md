@@ -21,26 +21,26 @@
 | Fuente de medición   | Estructuras de control dentro del código |
 
 
-| Nombre medida 3      | 						  |
+| Duplicación de código| 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Detección de código redundante innecesario |
+| Método de aplicación |Comparación de partes de código repetidas o similares |
+| Medición fórmula     |porcentaje de código duplicado respecto al código total |
+| Interpretación       |A porcentaje más alto código menos eficiente y con mayores problemas de mantenibilidad |
+| Tipo escala          |Ratio |
+| Tipo medida          |Cuantitativa |
+| Fuente de medición   |Interpretación del código fuente por herramientas de análisis estático |
 
 
-| Nombre medida 4      | 						  |
+| Code Smells          | 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Identificar malas practicas en el código |
+| Método de aplicación |Se analizan patrones de código con reglas predefinidas |
+| Medición fórmula     |Cuenta el número de patrones detectados |
+| Interpretación       |A mayor número de detecciones, menos calidad del código |
+| Tipo escala          |Ordinal |
+| Tipo medida          |Cualitativa |
+| Fuente de medición   |El código fuente y las reglas de calidad de código predefinidas |
 
 
 | Nombre medida 5      | 						  |
