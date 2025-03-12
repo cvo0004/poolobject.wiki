@@ -43,26 +43,27 @@
 | Fuente de medición   |El código fuente y las reglas de calidad de código predefinidas |
 
 
-| Nombre medida 5      | 						  |
+| Cobertura de código  | 			  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Medir la cantidad de código cubierto por las pruebas |
+| Método de aplicación |Ejecución del test con cobertura de código |
+| Medición fórmula     |Porcentaje de líneas ejecutadas en pruebas unitarias |
+| Interpretación       |A mayor valor mayor cantidad de código testeado |
+| Tipo escala          |Ratio |
+| Tipo medida          |Cuantitativa |
+| Fuente de medición   |Código fuente y código de testeo |
 
 
-| Nombre medida 6      | 						  |
+| Deuda técnica        | 			  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Cuantificación del esfuerzo en la corrección de problemas |
+| Método de aplicación |Estimación del tiempo necesario para las correcciones |
+| Medición fórmula     |Tiempo estimado para corregir problemas |
+| Interpretación       |A mayor tiempo, mas problemas a corregir |
+| Tipo escala          |Ratio |
+| Tipo medida          |Cuantitativa |
+| Fuente de medición   |Se basa en otras métricas que denotan fallos |
+
 
 | Nombre medida 7     | 						  |
 |----------------------|--------------------------|
