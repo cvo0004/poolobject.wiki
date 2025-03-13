@@ -1,5 +1,7 @@
 ## Conclusiones SonarQube
+La herramienta SonarQube es una plataforma potentísima para medir la calidad de un proyecto software. Da un montón de métricas que nos ayudan a validar el software programado en muchas facetas, como seguridad, testeo, eficiencia, etc.
 
+En general es una herramienta muy recomendable, profesional y ampliamente personalizable para dar el paso a producción proyectos con el nivel de calidad que queramos.
 
 ## Conclusiones Codebeat
 
