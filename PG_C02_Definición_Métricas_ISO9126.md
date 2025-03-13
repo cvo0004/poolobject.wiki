@@ -65,12 +65,12 @@
 | Fuente de medición   |Se basa en otras métricas que denotan fallos |
 
 
-| Nombre medida 7     | 						  |
+| Issues               | 			  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Identificar problemas según los estándares |
+| Método de aplicación |Análisis con reglas predefinidas |
+| Medición fórmula     |Cuenta el número de veces que saltan reglas |
+| Interpretación       |A mayor número, mas problemas a corregir |
+| Tipo escala          |Discreta |
+| Tipo medida          |Cualitativa |
+| Fuente de medición   |El código fuente y las reglas de calidad de código predefinidas |
