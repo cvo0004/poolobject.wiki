@@ -16,6 +16,9 @@ Sin embargo, presenta limitaciones en métricas avanzadas, como la detección de
 Si bien Codacy proporciona información valiosa sobre la calidad del código, su análisis debe complementarse con herramientas adicionales para obtener una evaluación más completa (API, opcional).
 
 ## Conclusiones Code Climate
+No se podido realizar la sincronización total de la aplicación.
+
+Si bien parece una aplicación bastante completa por los apartados que se muestran, la complejidad requerida para poder configurarla, hace que no sea amistosa para su uso. 
 
 
 
