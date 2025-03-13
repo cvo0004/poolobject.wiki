@@ -19,3 +19,4 @@ Si bien Codacy proporciona información valiosa sobre la calidad del código, su
 
 
 ## Conclusión de general 
+La conclusión general que podemos sacar tras haber probado las 4 herramientas es que SonarQube gana por goleada. No sólo permite sacar más métricas, sino que también lo vemos más intuitivo y profesional. No por nada está tan extendido en el ámbito de la empresa.
