@@ -4,8 +4,9 @@ La herramienta SonarQube es una plataforma potentísima para medir la calidad de
 En general es una herramienta muy recomendable, profesional y ampliamente personalizable para dar el paso a producción proyectos con el nivel de calidad que queramos.
 
 ## Conclusiones Codebeat
+La app CODEBEAT es una herramienta con mucha facilidad de configuración pero quizás no tan completa como otras analizadas por los otros miembros del equipo, que parecen a priori mas complejas y con una mayor variedad de métricas y de datos evaluables.
 
-
+La impresión inicial es que CODEBEAT es una herramienta enfocada a equipos o proyectos mas pequeños o de menor complejidad técnica, con una interfaz muy visual y sencilla y que le da prioridad a alguna métricas que consideramos claves, como pude ser la "complejidad ciclomática" "issues" o "duplicidad de código".
 
 ## Conclusiones Codacy
 En conclusión, Codacy es una herramienta para el análisis automatizado del código, permitiendo evaluar aspectos como cobertura de pruebas y duplicación. Su integración sencilla con CI/CD y su facilidad de uso lo convierten en una opción atractiva para el monitoreo continuo de calidad. 
