@@ -6,8 +6,11 @@
 
 
 ## Conclusiones Codacy
+En conclusión, Codacy es una herramienta para el análisis automatizado del código, permitiendo evaluar aspectos como cobertura de pruebas y duplicación. Su integración sencilla con CI/CD y su facilidad de uso lo convierten en una opción atractiva para el monitoreo continuo de calidad. 
 
+Sin embargo, presenta limitaciones en métricas avanzadas, como la detección de Code Smells y Deuda Técnica, aspectos que otras herramientas como SonarQube abordan con mayor profundidad. Se ha llegado al caso de contactar con el propio servicio técnico de Codacy para asegurarnos qué métricas se ven y cuáles no y poder dar a la práctica un análisis más profundo.
 
+Si bien Codacy proporciona información valiosa sobre la calidad del código, su análisis debe complementarse con herramientas adicionales para obtener una evaluación más completa (API, opcional).
 
 ## Conclusiones Code Climate
 
