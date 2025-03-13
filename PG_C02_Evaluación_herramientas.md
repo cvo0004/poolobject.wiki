@@ -10,7 +10,7 @@
 
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Líneas de código	     |No se muestran las líneas totales del proyecto salvo si se integran con una API endpoint.         |51 	     |0		        |161 líneas (incluidos los xml) | 
+| Líneas de código	     |No se muestran las líneas totales del proyecto salvo si se integran con una API endpoint.         |51 	     |21		        |161 líneas (incluidos los xml) | 
 | Complejidad ciclomática    |0%      |13 para la clase ReusablePool 	     |0		        |12	        | 
 | Duplicación de código	     |0%      |0 	     |0		        |0%	        | 
 | Code Smells	             |Confirmado por el servicio técnico de Codacy, no se trabaja la métrica de Code Smells.        |No es una métrica de CodeBeat 	     |0		        |23	        | 
@@ -18,4 +18,4 @@
 | Deuda técnica	             |Confirmado por el servicio técnico de Codacy, no se trabaja la métrica de Deuda Técnica        |CodeBeat no refleja un valor de deuda técnica 	     |NA		        |1h29m	        | 
 | Issues	             |3        |1 	     |0		        |23	        | 
 
-** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
+
