@@ -1,3 +1,13 @@
+# Vídeos de las herramientas
+
+* Codavy
+* Codebeat
+* Code Climate
+* SonarQube
+
+
+# Comparación de métricas extraidas de las herramientas
+
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
 | Líneas de código	     |No se muestran las líneas totales del proyecto salvo si se integran con una API endpoint.         | 	     |		        |161 líneas (incluidos los xml) | 
