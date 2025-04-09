@@ -1,5 +1,25 @@
 En este apartado se presentan un resumen de los intervalos propuestos por los estudiantes y calculados a partir de los estadísticos percentil 25% y percentil 75% de los valores de sus mediciones. 
-En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de medición con SourceMeter y este otro [vídeo](https://youtu.be/8Sxzlf5Z5ng) te enseña a calcular los valores umbrales de medidas utilizando el cuartil primero y tercero.
+
+##### Definición de métricas usadas
+- **TLOC (Total Lines of Code)**: Número total de líneas de código del proyecto o módulo.
+
+- **WMC (Weighted Methods per Class)**: Suma de la complejidad de los métodos dentro de una clase.
+
+- **DIT (Depth of Inheritance Tree)**: Nivel de profundidad de una clase dentro de la jerarquía de herencia.
+
+- **NOC (Number of Children)**: Número de subclases que heredan de una clase dada.
+
+- **CBO / CBOI (Coupling Between Objects)**: Número de clases con las que una clase está acoplada directa o indirectamente.
+
+- **RFC (Response For a Class)**: Número total de métodos que pueden ejecutarse en respuesta a un mensaje recibido por una clase.
+
+- **LCOM5**: Medida de la falta de cohesión entre métodos de una clase, cuanto mayor, menor cohesión.
+
+- **NM / NPM / NLM / NLPM**: Número total de métodos, métodos públicos, líneas por método y líneas en métodos públicos, respectivamente.
+
+- **NA / NPA / NLA / NLPA**: Número de atributos, atributos públicos, líneas por atributo y líneas en atributos públicos, respectivamente.
+
+- **McCC (McCabe's Cyclomatic Complexity)**: Promedio de la complejidad lógica de los métodos, basada en el número de decisiones del flujo de control.
 
 ### Métricas de Clases
 
