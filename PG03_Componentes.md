@@ -21,8 +21,8 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno4/Grupo4   | Componente 41                                        |              |
-|                  | **Suma total de TLLOC**                                   |              |
+| **Iván Fernández**| [Java CRM](https://github.com/austinwongdev/java-crm) es una aplicación sencilla de gestión de relaciones con clientes (CRM), desarrollada íntegramente en Java. El sistema está diseñado como una aplicación de escritorio orientada a facilitar tareas básicas de gestión de clientes, como añadir, editar y eliminar información, agendar citas, y generar reportes. El proyecto no depende de frameworks complejos como Spring, lo que lo hace ideal para entender la estructura de una aplicación CRM desde cero. Incluye una interfaz gráfica creada con JavaFX y funcionalidades que abarcan el ciclo básico de atención al cliente. Es una opción interesante para estudiantes o desarrolladores que quieran analizar o extender un CRM ligero en Java puro.                                        |      4094    |
+|                  | **Suma total de TLLOC**                                   |     **4094**         |
 
 
 
