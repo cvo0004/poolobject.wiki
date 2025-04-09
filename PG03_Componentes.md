@@ -4,12 +4,8 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno1/Grupo1   | Componente 11                                        |              |
-| Alumno1/Grupo1   | Componente 12                                        |              |
-| Alumno1/Grupo1   | Componente 13                                        |              |
-| Alumno1/Grupo1   | Componente 14                                        |              |
-|------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
+| **Mario Flores**    | **iDempiere** se centra en una solución de código abierto para empresas, que incorpora funciones de ERP (Planificación de Recursos Empresariales), CRM (Administración de Relaciones con Clientes), MFG (Manufactura), SCM (Administración de la Cadena de Suministro) y POS (Punto de Venta). Este proyecto está siendo soportado, por lo que hemos apreciado, por una comunidad de expertos, desarrolladores y usuarios finales, con el objetivo de proporcionar una solución empresarial integral y flexible.<br>iDempiere se distingue por su arquitectura modular, que posibilita a las compañías adaptar y ampliar sus funcionalidades de acuerdo a requerimientos particulares. Adicionalmente, su carácter de código abierto suprime los gastos de licencia, simplificando el acceso a compañías de variados tamaños. |  1378700        |
+|                  | **Suma total de TLLOC**                                 |    **1378700**          |
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
