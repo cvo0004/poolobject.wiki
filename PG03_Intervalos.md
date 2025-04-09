@@ -5,9 +5,9 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   WMC   |   DIT   |   NOC   |   CBO   |   CBOI  |    RFC  |  LCOM5   |  NM       |
 |------------------|---------|---------|---------|---------|---------|---------|----------|-----------|
-| Mario Flores     | 5-32    | 0-1     | 0-0     | 1-7     | 0-0     | 5-17    |   0-1    | 3-15      |
+| Mario Flores     | 5-32    | 0-1     | 0-0     | 1-7     | 0-0     | 5-17    |  0-1     | 3-15      |
 | Carlos Venero    | 0-4     | 0-1     | 0-0     | 0-5     | 0-0     | 0-5     |  0-1     | 0-6       |
-|                  |         |         |         |         |         |         |          |           |
+| Pablo Alonso     | 0-3     | 0-1     | 0-0     | 1-3     | 0-0     | 0-3     |  0-3     | 0-3       |
 |                  |         |         |         |         |         |         |          |           |
 
         
@@ -15,7 +15,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 |  Mario Flores    |  2-7    | 2-10    | 2-5     | 0-0     | 0-0     | 0-0     |  0-0     |
 |  Carlos Venero   |  0-4    | 0-3     | 0-2     | 0-0     | 0-0     | 0-0     |  0-0     |
-|                  |         |         |         |         |         |         |          |
+|  Pablo Alonso    |  0-3    | 0-3     | 0-3     | 0-0     | 0-0     | 0-0     |  0-0     |
 |                  |         |         |         |         |         |         |          |
 
 
@@ -26,8 +26,8 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos |   McCC   | TLOC    |
 |------------------|----------|----------|
 | Mario Flores     |  1-3     | 1378700  |
-| Carlos Venero    |  1-1     | 131455   |
-|                  |          |          |
+| Carlos Venero    |  1-1     |  131455  |
+| Pablo Alonso     |  1-1     |    5741  |
 |                  |          |          |
 
 
