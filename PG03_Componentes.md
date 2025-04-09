@@ -9,8 +9,8 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno2/Grupo2   | Componente 21                                        |              |
-|                  | **Suma total de TLLOC**                              |              |
+| **Carlos Venero**| [**WukongCRM-11.0-JAVA**](https://github.com/WuKongOpenSource/WukongCRM-11.0-JAVA) es un sistema de gestión de relaciones con clientes (CRM) desarrollado en Java, utilizando arquitectura de microservicios con Spring Cloud Alibaba. Este sistema está diseñado para optimizar la gestión de clientes en empresas, mejorando la eficiencia y productividad. El backend se basa en Spring Boot y MyBatis, mientras que el frontend puede estar implementado con tecnologías como Vue.js y ElementUI. WukongCRM ofrece más de 100 aplicaciones para la gestión de clientes, inteligencia empresarial y soporte para dispositivos móviles Android e iOS. Es una solución escalable y flexible, ideal para pequeñas y medianas empresas que necesitan un CRM robusto y adaptable a diversas necesidades.                                        | 131455           |
+|                  | **Suma total de TLLOC**                              |   **131455**          |
 
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
