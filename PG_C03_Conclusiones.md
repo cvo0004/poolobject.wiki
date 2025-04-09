@@ -11,8 +11,9 @@ Podemos ver que algunas métricas salen fuera de los valores normales, sobre tod
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 2
 
 
-## Conclusiones intervalos de medidas y valores anómalos del grupo 4
-
+## Conclusiones intervalos de medidas y valores anómalos del proyecto JavaCRM
+En el análisis del proyecto java-crm, algunas métricas salen fuera de los valores normales según los cuartiles calculados en base al tamaño de cada proyecto. La métrica RFC es bastante alta, lo que indica que algunas clases responden a muchos métodos, y eso puede significar que están haciendo demasiadas cosas. También se sale NPM, que mide cuántos métodos públicos hay, y NLPM, que cuenta los públicos definidos en la clase. Estos dos valores son más altos de lo habitual, lo que podría indicar que las clases están muy expuestas y no se está usando bien la encapsulación. Aunque no conozco en profundidad todas estas métricas, parece que el diseño del proyecto puede mejorarse dividiendo algunas clases grandes o limitando los métodos públicos.
+Además, sería interesante analizar los valores de estas medidas (umbrales y anómalos) desglosando por autor o tipo de entidad, y también según el tipo de característica (tamaño, complejidad, herencia…).
 
 
 
