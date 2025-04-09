@@ -8,7 +8,11 @@ El análisis de las métricas de calidad del proyecto iDempiere pone en evidenci
 Podemos ver que algunas métricas salen fuera de los valores normales, sobre todo por la parte baja (Q1). Esto significa que hay muchas clases muy simples, con pocos métodos o pocos públicos. Podría deberse a un diseño muy modular, pero también puede ser que muchas clases estén poco desarrolladas o sean muy internas. En cambio, no hay excesos en complejidad, herencia ni número de métodos altos.
 
 
-## Conclusiones intervalos de medidas y valores anómalos del grupo 2
+## Conclusiones intervalos de medidas y valores anómalos del proyecto Briana-CRM
+Presenta métricas que en su mayoría están dentro de los umbrales, lo que indica un diseño sencillo, con pocas clases y métodos, y un bajo acoplamiento.
+El desvio en las métricas WMC, RFC, LCOM5 y McCC indican un diseño simple, con bajo número de métodos y baja complejidad.
+Bajo CBO, NOC y CBOI,  es una señal bajo acoplamiento entre clases, y de que el proyecto podría estar bien modularizado.
+En general, las métricas sugieren un proyecto sencillo, con poco código y clases menos complejas. Sin embargo, también es importante considerar que, debido a la baja cantidad de líneas de código en comparación con las tenidas en cuenta en la media ponderada, el proyecto podría ser muy simple o incluso estar en sus primeras fases de desarrollo.
 
 
 ## Conclusiones intervalos de medidas y valores anómalos del proyecto JavaCRM
