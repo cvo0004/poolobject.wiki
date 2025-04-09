@@ -1,6 +1,6 @@
-## Conclusiones intervalos de medidas y valores anómalos del grupo 1
+## Conclusiones intervalos de medidas y valores anómalos del iDempiere
 
-Analizar los valores de las medidas (umbrales y anómalos)  desglosando por autor/tipo de entidad y por tipo de característica de la entidad de código (tamaño complejidad, herencia...) 
+El análisis de las métricas de calidad del proyecto iDempiere pone en evidencia un conjunto de valores que superan los umbrales establecidos, lo que refleja una estructura de código con elevada complejidad, clases con múltiples responsabilidades y una interfaz pública demasiado amplia. Destacan especialmente los indicadores WMC (32), NM (15), NPM (7), NLPM (10) y McCC (3), todos por encima de los límites recomendados, lo que sugiere métodos largos, lógicos y poco cohesionados, que dificultan la legibilidad, el testeo y el mantenimiento. Esta situación compromete la escalabilidad y sostenibilidad del sistema a medio y largo plazo. Por tanto, se recomienda realizar una refactorización orientada a reducir la complejidad ciclomática, dividir métodos extensos, limitar la exposición pública de las clases y reforzar el principio de responsabilidad única, con el objetivo de mejorar la calidad interna del software y facilitar su evolución futura.
 
 
 
