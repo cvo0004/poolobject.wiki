@@ -24,3 +24,7 @@ Además, sería interesante analizar los valores de estas medidas (umbrales y an
 ## Conclusión de general convergencia
 Tras observar los resultados finales nos damos cuenta de que en casi todas las métricas obtenemos resultados anómalos, que salen fuera de los umbrales calculados a través de la ponderación sobre líneas de código. Esto es debido principalmente a la diferencia de tamaño entre proyectos. Nos centramos en buscar proyectos similares en cuanto a su ámbito comercial y lenguaje, pero no nos dimos cuenta de que muchas métricas se escapan a los intervalos por esta razón. Tenemos dos proyectos bastante similares en cuanto a tamaño, pero los otros dos son bastante más grandes y hacen que los umbrales se distorsionen bastante y que los proyectos no converjan.<br>
 También nos hemos dado cuenta de que todas las métricas basadas en atributos las saca a 0. No estamos seguros si es por la versión gratuita de SourceMeter o por alguna configuración adicional o ejecución de una forma diferente que no hemos hecho.
+
+## Descarga de los archivos excel y pdf con las cuestiones:
+[Archivo Excel.](https://raw.githubusercontent.com/wiki/cvo0004/poolobject/ArchivosPG03/PG_C03.xlsx)<br>
+[Respuestas a las cuestiones.](https://raw.githubusercontent.com/wiki/cvo0004/poolobject/ArchivosPG03/C03_Preguntas%20de%20reflexión.pdf)
