@@ -8,7 +8,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Mario Flores     | 5-32    | 0-1     | 0-0     | 1-7     | 0-0     | 5-17    |  0-1     | 3-15      |
 | Carlos Venero    | 0-4     | 0-1     | 0-0     | 0-5     | 0-0     | 0-5     |  0-1     | 0-6       |
 | Pablo Alonso     | 0-3     | 0-1     | 0-0     | 1-3     | 0-0     | 0-3     |  0-3     | 0-3       |
-|                  |         |         |         |         |         |         |          |           |
+| Iván Fernández   | 5-15    | 0-1     | 0-0     | 1-5     | 0-0     | 6-22    |  1-1     | 4-13      |
 
         
 | Nombre apellidos |   NPM   |   NLM   |   NLPM  |   NA    |   NPA   |    NLA  |  NLPA    |
@@ -16,7 +16,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |  Mario Flores    |  2-7    | 2-10    | 2-5     | 0-0     | 0-0     | 0-0     |  0-0     |
 |  Carlos Venero   |  0-4    | 0-3     | 0-2     | 0-0     | 0-0     | 0-0     |  0-0     |
 |  Pablo Alonso    |  0-3    | 0-3     | 0-3     | 0-0     | 0-0     | 0-0     |  0-0     |
-|                  |         |         |         |         |         |         |          |
+|  Iván Fernández  |  1-6    | 3-8     | 1-6     | 0-0     | 0-0     | 0-0     |  0-0     |
 
 
 
@@ -28,7 +28,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Mario Flores     |  1-3     | 1378700  |
 | Carlos Venero    |  1-1     |  131455  |
 | Pablo Alonso     |  1-1     |    5741  |
-|                  |          |          |
+| Iván Fernández   |  1-1     |    4094  |
 
 
 
