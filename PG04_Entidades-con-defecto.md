@@ -9,136 +9,85 @@ C4: Rango de líneas de código donde aparece e hiperenlace al código fuente de
 C5: Conjunto de métricas e intervalos utilizados para su identificación si existen.
 C6: Otras consultas aplicadas para la detección.
 
-### Paquetes con defectos
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
                          
 ### Clases con defectos
 
 
-**Defectos dentro de clases- Medibles**
+**Defectos dentro de clases -  BadSmell 1**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-**Defectos dentro de clases- Complejidad innecesaria**
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|Nombre del defecto|Tipo de la entidad|Nombre único (cualificado)|Hiperenlace al código|Conjunto de métricas (si existen)|Fórmula aplicada|
+|------------------|------------------|--------------------------|---------------------|---------------------------------|----------------|
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
 
 
 
-**Defectos dentro de clases -  Duplicación**
+**Defectos dentro de clases -  BadSmell 2**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-
-**Defectos dentro de clases -  Lógica condicional**
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|Nombre del defecto|Tipo de la entidad|Nombre único (cualificado)|Hiperenlace al código|Conjunto de métricas (si existen)|Fórmula aplicada|
+|------------------|------------------|--------------------------|---------------------|---------------------------------|----------------|
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
 
 
-**Defectos entre clases - Datos**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+**Defectos dentro de clases -  BadSmell 3**
 
-
-**Defectos entre clases – Herencia**
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-**Defectos entre clases – Responsabilidad**
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-**Defectos entre clases- Adecuación al cambio**
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
-**Defectos entre clases- Biblioteca de clases**
-
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|Nombre del defecto|Tipo de la entidad|Nombre único (cualificado)|Hiperenlace al código|Conjunto de métricas (si existen)|Fórmula aplicada|
+|------------------|------------------|--------------------------|---------------------|---------------------------------|----------------|
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
 
 
 
 ### Métodos con defectos
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+
+**Defectos dentro de métodos -  BadSmell 1**
+
+|Nombre del defecto|Tipo de la entidad|Nombre único (cualificado)|Hiperenlace al código|Conjunto de métricas (si existen)|Fórmula aplicada|
+|------------------|------------------|--------------------------|---------------------|---------------------------------|----------------|
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+
+
+
+**Defectos dentro de métodos -  BadSmell 2**
+
+|Nombre del defecto|Tipo de la entidad|Nombre único (cualificado)|Hiperenlace al código|Conjunto de métricas (si existen)|Fórmula aplicada|
+|------------------|------------------|--------------------------|---------------------|---------------------------------|----------------|
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+
+
+
+**Defectos dentro de métodos -  BadSmell 3**
+
+|Nombre del defecto|Tipo de la entidad|Nombre único (cualificado)|Hiperenlace al código|Conjunto de métricas (si existen)|Fórmula aplicada|
+|------------------|------------------|--------------------------|---------------------|---------------------------------|----------------|
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
+|            	   |          		  |            				 |         			   |         		                 |                |
