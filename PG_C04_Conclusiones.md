@@ -71,12 +71,31 @@ Por otra parte, una vez encontrado este proyecto nos ha parecido una práctica i
 
 ### ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de detección puede identificar falsos positivos en las entidades de código?
 
+La implementación de normas cuantitativas (como NM + NOA > 20 para la Clase Amplia o NUMPAR > 5 para la lista de parámetros Largos) proporciona un criterio de detección objetivo; sin embargo, produce falsos positivos cuando no toma en cuenta el objetivo de la entidad. 
+
+Por ejemplo, en las clases de prueba `SiteMapParserBoltTest` (26 + 1 > 20) y `BasicURLNormalizerTest` (25 + 0 > 20) se respetan las reglas de Large Class solo porque recolectan una gran cantidad de casos de prueba, no porque su tamaño pueda afectar la conservación del código productivo. Asimismo, constructores como `SCProxy.SCProxy(...)` (9 parámetros) exceden el límite de la lista de parámetros Long debido a requerimientos de configuración, no a un diseño interno deficiente.
+
+Así pues, a pesar de que las métricas puedan identificar automáticamente entidades que superen los límites establecidos, resulta esencial incluir filtros contextuales (por ejemplo: pruebas vs. código productivo) y revisiones manuales. Solo de esta manera se previene categorizar como defectos circunstancias en las que el alto número de líneas, parámetros o complejidad ciclológica está justificado de manera funcional, asegurando que los límites funcionen como orientación y no como veredicto absoluto.
 
 ### ¿Ayudan las métricas a localizar defectos de código?
+
+Cuando hablamos de *Bad Smells* hacemos referencia a malas prácticas operativas y estructurales dentro de un código que es funcional. Por lo que el objetivo final no es la depuración de código. 
+
+Aun así, un código que es funcional puede tener defectos a la hora de evaluar comportamientos anómalos o no esperados, que es posible que puedan detectarse. Además, nos puede ayudar a la reutilización eficiente de código en diferentes proyectos, que permitan evitar fallos en modificaciones posteriores. 
+
+A pesar de esto, hay que asegurarse de que las herramientas que dan las métricas desprendan resultados que sean de confiables, ya que la experiencia nos ha mostrado que, por ejemplo, la respuesta de SourceMeter tiene que ser revisada. 
 
 
 ### ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo de los obtenidos después de realizar la práctica.
 
+
+No todos los fallos en el código pueden ser detectados a través de indicadores cuantitativos, ya que numerosas malas prácticas o dificultades de diseño son de naturaleza cualitativa y se basan en el objetivo y la claridad del código. 
+
+Por ejemplo, en la práctica identificamos, a través de métricas diversas, clases que excedían el límite de Large Class (NM + NOA > 20), tales como `Metadata` (26 + 0) o `CookieConverterTest` (21 + 0), aunque ambos son pruebas o contenedores de datos de prueba cuyo tamaño está justificado y no constituyen un defecto real.
+
+Igualmente, procedimientos con una amplia gama de parámetros, como el constructor `SCProxy.SCProxy(...)` (NUMPAR = 9), violaron la regla de Long Parameter List (umbral > 5), aunque tal gran número de parámetros se debe a la necesidad de inyectar diferentes dependencias y no a un diseño incorrecto.
+
+Estos ejemplos evidencian que existen fallos—como un código complicado de comprender debido a un mal nombre, lógicas duplicadas delicadas o infracciones al patrón arquitectónico—que no se manifiestan en métricas numéricas y necesitan ser revisados manualmente o utilizando instrumentos de análisis semántico.
 
 ### Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
