@@ -81,3 +81,17 @@ Ver comentario sobre las métricas obtenidas en la página de conclusiones.
 | filter 				   | Método            | org.apache.stormcrawler.jsoup.LinkParseFilter.filter(LString;[BLorg.jsoup.nodes.Document;LParseResult;)V                                                                             | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/jsoup/LinkParseFilter.java#L60)                       | CC = 552885           | CC > 10 → 552885 > 10  |
 | testRedirects            | Método            | org.apache.stormcrawler.protocol.HttpRobotRulesParserRedirectTest.testRedirects()V                                                                                                   | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/test/java/org/apache/stormcrawler/protocol/HttpRobotRulesParserRedirectTest.java#L106)  | CC = 271132           | CC > 10 → 271132 > 10  |
 | run                      | Método            | org.apache.stormcrawler.bolt.FetcherBolt$FetcherThread.run()V                                                                                                                        | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/bolt/FetcherBolt.java#L471)                           | CC = 694789           | CC > 10 → 694789 > 10  |
+
+
+
+
+
+
+
+**Defectos dentro de métodos -  Feature Envy**
+
+|Nombre del defecto     |Tipo de la entidad|Nombre único (cualificado)                                                                     |Hiperenlace al código                                                                                     |Herramienta utilizada |
+|-----------------------|------------------|-----------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|----------------------|
+|testSimpleProxyManager |Método            |core.src.test.java.org.apache.stormcrawler.proxy.SingleProxyManagerTest.testSimpleProxyManager | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/test/java/org/apache/stormcrawler/proxy/SingleProxyManagerTest.java#L26) |Incode |
+|testProxyConstructor   |Método            |core.src.test.java.org.apache.stormcrawler.proxy.SCProxyTest                                   | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/test/java/org/apache/stormcrawler/proxy/SCProxyTest.java#L25)            |Incode |
+
