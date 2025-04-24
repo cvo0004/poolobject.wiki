@@ -73,26 +73,14 @@ C6: Otras consultas aplicadas para la detección.
 
 
 
-**Defectos dentro de métodos -  BadSmell 2**
+**Defectos dentro de métodos -  Switch Statements**
 
-|Nombre del defecto|Tipo de la entidad|Nombre único (cualificado)|Hiperenlace al código|Conjunto de métricas (si existen)|Fórmula aplicada|
-|------------------|------------------|--------------------------|---------------------|---------------------------------|----------------|
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
+Ver comentario sobre las métricas obtenidas en la página de conclusiones.
 
-
-
-**Defectos dentro de métodos -  BadSmell 3**
-
-|Nombre del defecto|Tipo de la entidad|Nombre único (cualificado)|Hiperenlace al código|Conjunto de métricas (si existen)|Fórmula aplicada|
-|------------------|------------------|--------------------------|---------------------|---------------------------------|----------------|
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
+| Nombre entidad           | Tipo de entidad   | Nombre único cualificado                                                                                                                                                             | Enlace al código                                                                                                                                                         | Métricas utilizadas   | Fórmula de detección   |
+|:-------------------------|:------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------|:-----------------------|
+| execute                  | Método            | org.apache.stormcrawler.bolt.JSoupParserBolt.execute(LTuple;)V                                                                                                                       | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/bolt/JSoupParserBolt.java#L167)                       | CC = 786026           | CC > 10 → 786026 > 10  |
+| execute                  | Método            | org.apache.stormcrawler.bolt.SimpleFetcherBolt.execute(LTuple;)V                                                                                                                     | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/bolt/SimpleFetcherBolt.java#L241)                     | CC = 724138           | CC > 10 → 724138 > 10  |
+| filter 				   | Método            | org.apache.stormcrawler.jsoup.LinkParseFilter.filter(LString;[BLorg.jsoup.nodes.Document;LParseResult;)V                                                                             | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/jsoup/LinkParseFilter.java#L60)                       | CC = 552885           | CC > 10 → 552885 > 10  |
+| testRedirects            | Método            | org.apache.stormcrawler.protocol.HttpRobotRulesParserRedirectTest.testRedirects()V                                                                                                   | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/test/java/org/apache/stormcrawler/protocol/HttpRobotRulesParserRedirectTest.java#L106)  | CC = 271132           | CC > 10 → 271132 > 10  |
+| run                      | Método            | org.apache.stormcrawler.bolt.FetcherBolt$FetcherThread.run()V                                                                                                                        | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/bolt/FetcherBolt.java#L471)                           | CC = 694789           | CC > 10 → 694789 > 10  |
