@@ -13,16 +13,20 @@ C6: Otras consultas aplicadas para la detección.
 ### Clases con defectos
 
 
-**Defectos dentro de clases -  BadSmell 1**
+**Defectos dentro de clases -  Large Class**
 
-|Nombre del defecto|Tipo de la entidad|Nombre único (cualificado)|Hiperenlace al código|Conjunto de métricas (si existen)|Fórmula aplicada|
-|------------------|------------------|--------------------------|---------------------|---------------------------------|----------------|
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
+| Nombre entidad         | Tipo de entidad   | Nombre único cualificado                                        | Enlace al código                                                                                                                                                     | Métricas utilizadas   | Fórmula de detección            |
+|:-----------------------|:------------------|:----------------------------------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------------|:--------------------------------|
+| Metadata               | Clase             | org.apache.stormcrawler.Metadata                                | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/Metadata.java)                                | NM = 26.0, NOA = 0.0  | NM + NOA > 20 → 26.0 + 0.0 > 20 |
+| JSoupParserBolt        | Clase             | org.apache.stormcrawler.bolt.JSoupParserBolt                    | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/bolt/JSoupParserBolt.java)                    | NM = 12.0, NOA = 1.0  | NM + NOA > 20 → 12.0 + 1.0 > 20 |
+| SimpleFetcherBolt      | Clase             | org.apache.stormcrawler.bolt.SimpleFetcherBolt                  | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/bolt/SimpleFetcherBolt.java)                  | NM = 12.0, NOA = 1.0  | NM + NOA > 20 → 12.0 + 1.0 > 20 |
+| SiteMapParserBoltTest  | Clase             | org.apache.stormcrawler.bolt.SiteMapParserBoltTest              | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/test/java/org/apache/stormcrawler/bolt/SiteMapParserBoltTest.java)              | NM = 26.0, NOA = 1.0  | NM + NOA > 20 → 26.0 + 1.0 > 20 |
+| BasicURLNormalizerTest | Clase             | org.apache.stormcrawler.filtering.BasicURLNormalizerTest        | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/test/java/org/apache/stormcrawler/filtering/BasicURLNormalizerTest.java)        | NM = 25.0, NOA = 0.0  | NM + NOA > 20 → 25.0 + 0.0 > 20 |
+| ParseFilters           | Clase             | org.apache.stormcrawler.parse.ParseFilters                      | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/parse/ParseFilters.java)                      | NM = 18.0, NOA = 4.0  | NM + NOA > 20 → 18.0 + 4.0 > 20 |
+| CookieConverterTest    | Clase             | org.apache.stormcrawler.util.CookieConverterTest                | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/test/java/org/apache/stormcrawler/util/CookieConverterTest.java)                | NM = 21.0, NOA = 0.0  | NM + NOA > 20 → 21.0 + 0.0 > 20 |
+| BasicURLNormalizer     | Clase             | org.apache.stormcrawler.filtering.basic.BasicURLNormalizer      | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/filtering/basic/BasicURLNormalizer.java)      | NM = 12.0, NOA = 3.0  | NM + NOA > 20 → 12.0 + 3.0 > 20 |
+| HttpProtocol           | Clase             | org.apache.stormcrawler.protocol.httpclient.HttpProtocol        | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/protocol/httpclient/HttpProtocol.java)        | NM = 15.0, NOA = 2.0  | NM + NOA > 20 → 15.0 + 2.0 > 20 |
+| HttpProtocol           | Clase             | org.apache.stormcrawler.protocol.okhttp.HttpProtocol            | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/protocol/okhttp/HttpProtocol.java)            | NM = 12.0, NOA = 2.0  | NM + NOA > 20 → 12.0 + 2.0 > 20 |
 
 
 
@@ -55,16 +59,17 @@ C6: Otras consultas aplicadas para la detección.
 ### Métodos con defectos
 
 
-**Defectos dentro de métodos -  BadSmell 1**
+**Defectos dentro de métodos -  Long Parameter List**
 
-|Nombre del defecto|Tipo de la entidad|Nombre único (cualificado)|Hiperenlace al código|Conjunto de métricas (si existen)|Fórmula aplicada|
-|------------------|------------------|--------------------------|---------------------|---------------------------------|----------------|
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
+| Nombre entidad    | Tipo de entidad | Nombre único cualificado                                                            | Enlace al código                         | Métricas utilizadas   | Fórmula de detección   |
+|:------------------|:----------------|:------------------------------------------------------------------------------------|:-----------------------------------------|:----------------------|:-----------------------|
+| handleException   | Método          | org.apache.stormcrawler.bolt.JSoupParserBolt.handleException                        | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/bolt/JSoupParserBolt.java#L432) | NUMPAR = 6.0          | NUMPAR > 5 → 6.0 > 5   |
+| SCProxy           | Método          | org.apache.stormcrawler.proxy.SCProxy.SCProxy                                       | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/proxy/SCProxy.java#L88)         | NUMPAR = 9.0          | NUMPAR > 5 → 9.0 > 5   |
+| buildCookieString | Método          | org.apache.stormcrawler.util.CookieConverterTest.buildCookieString                  | [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/test/java/org/apache/stormcrawler/util/CookieConverterTest.java#L316)| NUMPAR = 6.0          | NUMPAR > 5 → 6.0 > 5   |
+| FilteredProtocol  | Método          | org.apache.stormcrawler.protocol.DelegatorProtocol$FilteredProtocol.FilteredProtocol| [código fuente](https://github.com/apache/incubator-stormcrawler/blob/main/core/src/main/java/org/apache/stormcrawler/protocol/DelegatorProtocol.java#L116) | NUMPAR = 6.0         | NUMPAR > 5 → 6.0 > 5   |
+
+
+
 
 
 
