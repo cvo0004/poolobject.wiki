@@ -1,6 +1,10 @@
-## Conclusiones aplicaciones de identificación de defectos del grupo 1
+## Conclusiones aplicaciones de identificación de defectos Large Class y Long Parameter List
 
-Analizar la experiencia de identificación de defectos mediante herramientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  
+* Conclusión de Large Class: 
+Para este proceso de detección se han utilizado las métricas obtenidas por SourceMeter de las clases. El BadSmell Large Class lo hemos detectado con la fórmula de la literatura: NOM + NOF > 20. Como SourceMeter no nos da estas métricas hemos usado las que consideramos equivalentes en la mayoría de los casos, pero con otra nomenclatura, NM y NOA. Tras la realización de la revisión manual de estos casos positivos veo que parece que los datos están falseados en su mayoría. No los quito porque no estoy seguro de cómo hace SourceMeter para considerar cuando es un atributo y cuando no, etc y si tiene en cuenta las clases de las que heredan. Por lo que podría tener una lógica interna, la cual desconozco.
+
+* Conclusión de Long Parameter List:
+Para este proceso de detección se han utilizado las métricas obtenidas por SourceMeter de las clases. El BadSmell Large Class lo hemos detectado con la fórmula de la literatura:  NOP > 5. Como SourceMeter no nos da estas métricas hemos usado las que consideramos equivalentes en este caso, pero con otra nomenclatura, NUMPAR > 5. Tras una revisión manual de los métodos observamos que las métricas son correctas y que pasa de 5 parámetros en todos los métodos.  
 
 ## Conclusiones aplicaciones de identificación de defectos Switch Statements
 
