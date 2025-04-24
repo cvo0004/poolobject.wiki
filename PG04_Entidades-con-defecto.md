@@ -43,16 +43,13 @@ C6: Otras consultas aplicadas para la detección.
 
 
 
-**Defectos dentro de clases -  BadSmell 3**
+**Defectos dentro de clases -  Data class**
 
-|Nombre del defecto|Tipo de la entidad|Nombre único (cualificado)|Hiperenlace al código|Conjunto de métricas (si existen)|Fórmula aplicada|
-|------------------|------------------|--------------------------|---------------------|---------------------------------|----------------|
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
+|Nombre del defecto |Tipo de la entidad |Nombre único (cualificado)                         |Hiperenlace al código				  																												      |Herramienta utilizada         |
+|-------------------|-------------------|---------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------|
+|SCProxy            |Clase             |org.apache.stormcrawler.proxy.SCProxy               |[código fuente](https://github.com/apache/incubator-stormcrawler/blob/master/core/src/main/java/org/apache/stormcrawler/proxy/SCProxy.java)              |Incode                        |
+|Outlink            |Clase             |org.apache.stormcrawler.parse.Outlink               |[código fuente](https://github.com/apache/incubator-stormcrawler/blob/master/core/src/main/java/org/apache/stormcrawler/parse/Outlink.java)              |Incode                        |
+|ProtocolResponse   |Clase             |org.apache.stormcrawler.protocol.ProtocolResponse   |[código fuente](https://github.com/apache/incubator-stormcrawler/blob/master/core/src/main/java/org/apache/stormcrawler/protocol/ProtocolResponse.java)  |Incode                        |
 
 
 
