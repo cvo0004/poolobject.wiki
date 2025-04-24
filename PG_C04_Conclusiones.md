@@ -25,11 +25,38 @@ Este tipo de diseño suele incrementar el acoplamiento y reducir el encapsulamie
 ![imagen](https://github.com/user-attachments/assets/0fbf31e1-fac8-477b-a2ad-ce7587d2e791)
 
 
-## Conclusiones aplicaciones de identificación de defectos del grupo 4
+## Conclusiones aplicaciones de identificación de defectos Data Class
 
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  
+Al no devolvernos inCode los datos utilizados para los resultados añadimos el siguiente análisis. 
 
+Las clases `SCProxy`, `Outlink` y `ProtocolResponse` presentan el code smell **Data Class**. Al analizar las clases mencionadas, se observa que:
 
+- **SCProxy**: Parece actuar como un contenedor de configuración o estado relacionado con proxies, sin implementar lógica propia significativa.
+
+- **Outlink**: Probablemente representa enlaces salientes extraídos durante el proceso de análisis, almacenando información como la URL y el texto del enlace, pero sin métodos que operen sobre estos datos.
+
+- **ProtocolResponse**: Es probable que encapsule la respuesta de una solicitud de red, conteniendo datos como el contenido, los encabezados y el código de estado, pero delegando el procesamiento de estos datos a otras clases.
+
+Estas clases exponen sus datos a través de *getters* y *setters* sin proporcionar métodos que encapsulen comportamientos relacionados. Para su análisis nos basamos en las siguientes métricas:
+
+- **WOC (Weight of Class)**: Proporción de métodos funcionales públicos respecto al total de miembros públicos.
+- **NOPA (Number of Public Attributes)**: Número de atributos públicos.
+- **NOAM (Number of Accessor Methods)**: Número de métodos de acceso (*getters* y *setters*).
+- **WMC (Weighted Method Count)**: Conteo ponderado de métodos, que refleja la complejidad de la clase.
+
+La regla en la que posiblemente se ha basado *inCode* para considerarlas como *Data Class* es la siguiente:
+
+```
+WOC < 0.33 AND ((NOPA + NOAM > 5 AND WMC < 31) OR (NOPA + NOAM > 8 AND WMC < 47))
+```
+
+Con este criterio, y con un análisis visual de la clase, las clases tienen un **WOC bajo**, **NOPA y NOAM altos**, y una **complejidad baja**.
+
+Como recomendaciones para mitigar este *code smell*:
+
+- **Encapsular comportamiento**: Mover métodos que operan sobre los datos de estas clases desde otras clases hacia la propia clase, promoviendo una mayor cohesión.
+
+- **Reducir exposición de datos**: Limitar el acceso directo a los atributos, evitando *getters* y *setters* innecesarios, y proporcionando método
 
 
 ## Conclusión de general convergencia
