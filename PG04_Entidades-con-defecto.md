@@ -30,16 +30,6 @@ C6: Otras consultas aplicadas para la detección.
 
 
 
-**Defectos dentro de clases -  BadSmell 2**
-
-|Nombre del defecto|Tipo de la entidad|Nombre único (cualificado)|Hiperenlace al código|Conjunto de métricas (si existen)|Fórmula aplicada|
-|------------------|------------------|--------------------------|---------------------|---------------------------------|----------------|
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
-|            	   |          		  |            				 |         			   |         		                 |                |
 
 
 
