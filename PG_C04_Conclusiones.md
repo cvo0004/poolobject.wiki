@@ -1,3 +1,5 @@
+# Conclusiones de la práctica
+
 ## Conclusiones aplicaciones de identificación de defectos Large Class y Long Parameter List
 
 * Conclusión de Large Class: 
@@ -64,3 +66,19 @@ Como recomendaciones para mitigar este *code smell*:
 Solo hemos conseguido sacar 5 BadSmells de los 6 que se pedían. Hemos tenido verdaderos problemas para encontrar proyectos que nos devolviesen suficientes, por lo que al final nos hemos quedado con este. Así mismo hemos tenido problemas con las dos herramientas PMC e InCode, debido principalmente a la mala compatibilidad con sistemas modernos, posiblemente también por las versiones de Java y Eclipse. De hecho, nos hemos inclinado por sacar BadSmells con las métricas de SourceMeter porque varios compañeros no hemos sido capaces de poner en funcionamiento las herramientas, y hemos invertido más tiempo casi en intentar esto y encontrar proyectos adecuados que en realizar los análisis, etc. De hecho PMC no nos ha funcionado para este proyecto. Incode por el contrario a los compañeros que les funcionaba les ha ido siempre, pero tenían la limitación de las 100.000 líneas de código, por lo que cuando un proyecto grande tenía muchos BadSmells no podíamos aprovecharlo.
 
 Por otra parte, una vez encontrado este proyecto nos ha parecido una práctica interesante, la dinámica de detectar posibles BadSmells y analizarlos manualmente para detectar falsos positivos es interesante. Si que echamos de menos que en InCode diese más información adicional para poder verificar manualmente que el análisis que hace es correcto y en qué se basa exactamente. En PMC aunque no lo hemos hecho entendemos que es una herramienta bastante potente, pero más si es usada por software que elija y muestre las reglas y sus resultados de mejor manera, como por ejemplo hace SonarQube.
+
+# Preguntas de reflexión para las conclusiones
+
+### ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de detección puede identificar falsos positivos en las entidades de código?
+
+
+### ¿Ayudan las métricas a localizar defectos de código?
+
+
+### ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo de los obtenidos después de realizar la práctica.
+
+
+### Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
+
+
+### Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
